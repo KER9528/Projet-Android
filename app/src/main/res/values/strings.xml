@@ -1,3 +1,65 @@
 <resources>
     <string name="app_name">Carnet de voyage</string>
+
+    <!-- Écran principal -->
+    <string name="titre_accueil">Mes destinations</string>
+    <string name="dernier_pays">Dernier pays consulté : %1$s</string>
+    <string name="aucun_pays">Aucun pays consulté</string>
+    <string name="btn_ajouter">Ajouter un lieu</string>
+    <string name="liste_vide">Aucun lieu enregistré</string>
+
+    <!-- Écran de détail -->
+    <string name="titre_detail">Détails du lieu</string>
+    <string name="label_nom">Nom du lieu</string>
+    <string name="label_pays">Pays</string>
+    <string name="label_description">Description</string>
+    <string name="label_note">Note</string>
+    <string name="note_lieu">Note : %1$d/5</string>
+    <string name="image_lieu">Photo du lieu</string>
+    <string name="btn_retour">Retour</string>
+    oui
+    <!-- Formulaire d'ajout -->
+    <string name="titre_ajout">Ajouter un lieu</string>
+    <string name="hint_nom">Entrez le nom du lieu</string>
+    <string name="hint_pays">Entrez le pays</string>
+    <string name="hint_description">Décrivez le lieu</string>
+    <string name="hint_note">Entrez une note entre 1 et 5</string>
+    <string name="btn_enregistrer">Enregistrer</string>
+    <string name="btn_annuler">Annuler</string>
+
+    <!-- Messages d'erreur -->
+    <string name="erreur_nom">Veuillez saisir le nom du lieu</string>
+    <string name="erreur_pays">Veuillez saisir le pays</string>
+    <string name="erreur_description">Veuillez saisir une description</string>
+    <string name="erreur_note">Veuillez saisir une note</string>
+    <string name="erreur_note_invalide">La note doit être un entier entre 1 et 5</string>
+
+    <!-- Message de confirmation -->
+    <string name="confirmation_ajout">Formulaire validé avec succès !</string>
+
+    <string-array name="exemple_tour_eiffel">
+        <item>Tour Eiffel</item>
+        <item>France</item>
+        <item>Un monument qui offre une vue sur Paris.</item>
+    </string-array>
+    <string-array name="exemple_colisee">
+        <item>Colisée</item>
+        <item>Italie</item>
+        <item>Un amphithéâtre antique situé à Rome.</item>
+    </string-array>
+    <string-array name="exemple_sagrada_familia">
+        <item>Sagrada Família</item>
+        <item>Espagne</item>
+        <item>Une basilique conçue par Antoni Gaudí à Barcelone.</item>
+    </string-array>
+    <string-array name="exemple_mont_fuji">
+        <item>Mont Fuji</item>
+        <item>Japon</item>
+        <item>Un volcan que les randonneurs peuvent gravir en été.</item>
+    </string-array>
+    <string-array name="exemple_chutes_ekom">
+        <item>Chutes d’Ekom-Nkam</item>
+        <item>Cameroun</item>
+        <item>Des cascades entourées de forêt.</item>
+    </string-array>
 </resources>
