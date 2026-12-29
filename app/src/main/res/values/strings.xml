@@ -17,7 +17,6 @@
     <string name="note_lieu">Note : %1$d/5</string>
     <string name="image_lieu">Photo du lieu</string>
     <string name="btn_retour">Retour</string>
-    oui
     <!-- Formulaire d'ajout -->
     <string name="titre_ajout">Ajouter un lieu</string>
     <string name="hint_nom">Entrez le nom du lieu</string>
